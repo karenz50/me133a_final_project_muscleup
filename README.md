@@ -1,4 +1,4 @@
-# Muscleup: a Unitree G1 humanoid doing a muscleup in RViz
+# Muscleup
 
 **ME 133a Final Project** · Samuel Xie & Karen Zhou · December 2026
 
